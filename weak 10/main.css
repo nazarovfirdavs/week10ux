@@ -1,0 +1,14 @@
+body{
+    background-image: url('background.jpg');
+    background-size: cover;    
+    background-position: center;  
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+}
+.text{
+    margin: 100px 100px 100px;
+    color: aliceblue;
+    width: 50%;
+}
